@@ -4,6 +4,7 @@
 * #### Setting Variables
 * * [Decvar Function](https://github.com/NikTee/Olas/wiki/Variables)
 * * [Setvar Function](https://github.com/NikTee/Olas/wiki/Variables)
+* * [Input Function](https://github.com/NikTee/Olas/wiki/Variables)
 * * #### Math Variables
 * * * [Mathstart Function](https://github.com/NikTee/Olas/wiki/Math-Variables)
 * * * [Mathadd Function](https://github.com/NikTee/Olas/wiki/Math-Variables)
