@@ -15,3 +15,11 @@ If you would like to reference to a variable in a seperate function, you refer t
 print `x`
 ```
 The code above, paired with the `decvar x` and `setvar 2` above it, would print out '2'.
+
+
+Another form of variable is the `input` variable. This allows the user to input what the variable is equal to.
+For example, I could do:
+```
+input x
+```
+And it would ask the user to type whatever `x` equals.
