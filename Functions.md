@@ -1,6 +1,13 @@
 * #### Printing Text
 * * [Print Function](https://github.com/NikTee/Olas/wiki/Printing-Text)
 * * [Newline Function](https://github.com/NikTee/Olas/wiki/Printing-Text)
+* #### Conditional
+* * #### If Statement
+* * * [Ifval1 Function](https://github.com/NikTee/Olas/wiki/If-Statement)
+* * * [Ifcond Function](https://github.com/NikTee/Olas/wiki/If-Statement)
+* * * [Ifval2 Function](https://github.com/NikTee/Olas/wiki/If-Statement)
+* * * [Ifdo Function](https://github.com/NikTee/Olas/wiki/If-Statement)
+* * * [Ifelsedo Function](https://github.com/NikTee/Olas/wiki/If-Statement)
 * #### Setting Variables
 * * [Decvar Function](https://github.com/NikTee/Olas/wiki/Variables)
 * * [Setvar Function](https://github.com/NikTee/Olas/wiki/Variables)
