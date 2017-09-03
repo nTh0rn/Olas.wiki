@@ -23,3 +23,5 @@ Let me first say, why are you doing this? Olas is a horrible, inefficient, stupi
 * [6.0 Making A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function)
 * * [6.1 Declaring A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#declaring-a-function)
 * * [6.2 Calling A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#calling-a-function)
+* [7.0 Clearing Screen](https://github.com/NikTee/Olas/wiki/Clearing-Screen)
+* [8.0 Closing Script](https://github.com/NikTee/Olas/wiki/Closing-Script)
