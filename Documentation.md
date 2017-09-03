@@ -21,5 +21,5 @@ Let me first say, why are you doing this? Olas is a horrible, inefficient, stupi
 * * [5.1 If Statement](https://github.com/NikTee/Olas/wiki/If-Statement)
 * * [5.2 If Else Do](https://github.com/NikTee/Olas/wiki/If-Statement#ifelsedo)
 * [6.0 Making A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function)
-* * [5.1 If Statement](https://github.com/NikTee/Olas/wiki/If-Statement)
-* * [5.2 If Else Do](https://github.com/NikTee/Olas/wiki/If-Statement#ifelsedo)
+* * [6.1 Declaring A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#declaring-a-function)
+* * [6.2 Calling A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#calling-a-function)
