@@ -15,7 +15,7 @@ Example:
 ```
 print `x`
 ```
-
+### Limitations
 One major limitation with Olas, however, is that functions can only accept 1 parameter. For the print-function, this means you cannot print text and variables in the same function.
 
 This means you cannot do this:
