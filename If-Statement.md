@@ -1,51 +1,54 @@
-If statements consist of 4 different functions.
+If statements in Olas have 4-5 functions.
+### If Statement Values
+To tell Olas what value your testing, you use the `ifval1` function.
 
-Your first function is `ifval1`. This function is the first parameter you will be testing in your if-statement.
+Example:
+```
+ifval1 5
+```
 
-The next function is `ifcond`. This defines what condition the first parameter will be tested against.
+To tell Olas what value your testing your first value against, you use the `ifval2` function.
 
-The second to last function is `ifval2`. This is what will be tested against the parameter of `ifval1` using the `ifcond` condition.
+Example:
+```
+ifval2 10
+```
 
-The last function is `ifdo`. This is what the if-statement will do if its conditions are met.
+### If Statement Conditions
+To tell Olas what condition to use to test value 2 against value 1, you use the `ifcond` function.
 
-An optional function is `ifelsedo`, which means that if the conditions were false, then do this instead.
+Example:
+```
+ifcond lt
+```
 
-Here is an example script:
-```python
+The parameters you can give `ifcond` are:
+
+`lt` - Less Than
+
+`gt` - Greater Than
+
+`eq` - Equal To
+### If Statement Action
+To tell Olas what to do if the if-statement is true, you use the `ifdo` function.
+
+Example:
+```
+ifdo print Hello World!
+```
+
+If you want it do something if it isn't true, you use the `ifelsedo` function.
+
+Example:
+```
+ifelsedo print World Hello!
+```
+
+### If Statement Example
+```
 ifval1 5
 ifcond lt
 ifval2 10
 ifdo print 5 is less than 10.
-ifelsedo print 5 is not less than 10.
-```
-
-### ifval1
-This function can accept a variable, number, or string as a parameter.
-
-### ifcond
-This function can accept either 'lt', 'gt', or 'eq' as a parameter.
-
-Inputting `lt` will set the condition to 'Less Than'.
-
-Inputting `gt` will set the condition to 'Greater Than'.
-
-Inputting `eq` will set the condition to 'Equal To'.
-
-### ifval2
-This function can accept a variable, number, or string as a parameter.
-
-### ifdo
-This function accepts any other function, along with that function's parameters.
-
-For example:
-```python
-ifdo print hello!
-```
-
-### ifelsedo
-This function accepts any other function, along with that function's parameters.
-
-For example:
-```python
-ifelsedo print hello!
+ifelsedo print 5 is somehow not less than 10.
 ```
