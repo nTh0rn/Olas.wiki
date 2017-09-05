@@ -32,4 +32,4 @@ Let me first say, why are you doing this? Olas is a horrible, inefficient, stupi
 * * [5.1.3 If Statement Example](https://github.com/NikTee/Olas/wiki/If-Statement#if-statement-action)
 * [6.0 Making A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function)
 * * [6.1 Declaring A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#declaring-a-function)
-* * [6.2 Calling A Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#calling-a-function)
+* * [6.2 Going To Function](https://github.com/NikTee/Olas/wiki/Making-A-Function#going-to-function)
