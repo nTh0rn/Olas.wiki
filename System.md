@@ -27,3 +27,18 @@ Example:
 ```
 execute file.exe
 ```
+
+### Clearing Screen
+To clear the screen, use the `clean` function.
+
+Example:
+```
+clean
+```
+### Exiting Screen
+To exit your Olas script, use the `end` function.
+
+Example:
+```
+end
+```
