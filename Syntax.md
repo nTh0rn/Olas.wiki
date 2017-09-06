@@ -1,4 +1,4 @@
-### Formatting your script.
+### Formatting your script
 Olas's syntax is very odd.
 
 Every Olas script must start with a blank line.
