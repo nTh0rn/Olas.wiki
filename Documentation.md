@@ -5,7 +5,7 @@ Let me first say, why are you doing this? Olas is a horrible, inefficient, stupi
 * * [1.1 Running A Script via Olas.bat](https://github.com/NikTee/Olas/wiki/Running-A-Script#opening-via-olasbat)
 * * [1.2 Running A Script In Terminal](https://github.com/NikTee/Olas/wiki/Running-A-Script#opening-via-terminal)
 * [2.0 Script Syntax](https://github.com/NikTee/Olas/wiki/Syntax)
-* * [2.1 Script Syntax](https://github.com/NikTee/Olas/wiki/Syntax#script-syntax)
+* * [2.1 Formatting Your Script](https://github.com/NikTee/Olas/wiki/Syntax#script-syntax)
 * * [2.2 Inputting Parameters](https://github.com/NikTee/Olas/wiki/Syntax#inputting-parameters)
 * [3.0 Hello World!](https://github.com/NikTee/Olas/wiki/Hello-World!)
 * * [3.1 Printing Text](https://github.com/NikTee/Olas/wiki/Hello-World!#printing-text)
