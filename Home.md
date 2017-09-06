@@ -4,5 +4,5 @@ Olas is a programming language made in the windows language Batch. It was starte
 
 Olas is not intended to actually be a good choice as a programming language. It exists only as an experience ran by [Nick T.](https://github.com/NikTee)
 
-* [Functions](https://github.com/NikTee/Olas/wiki/Functions)
-* [Syntax](https://github.com/NikTee/Olas/wiki/Syntax)
+* [DOCUMENTATION](https://github.com/NikTee/Olas/wiki/Documentations)
+* [SYNTAX](https://github.com/NikTee/Olas/wiki/Syntax)
